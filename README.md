@@ -1,5 +1,7 @@
 # RealtyLeadsAI Acquisitions Manager
 
+[Version 0.2.0](releases/0.2.0.md) uses SDK 5.80.0 for shared ticket discussions and recovery within existing permissions.
+
 [Version 0.1.3](releases/0.1.3.md) on SDK 5.76.0. A manager agent (`manager.v1`) that owns a real-estate acquisitions
 pipeline for a C-Sweet business. It works with the **RealtyLeadsAI Lead Research Analyst** and
 the **RealtyLeadsAI plugin** (≥ 0.2.0). It never contacts a lead and never changes provider records.

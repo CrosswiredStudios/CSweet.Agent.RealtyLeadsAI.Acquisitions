@@ -15,7 +15,7 @@
   },
   "id": "com.crosswiredstudios.agent.realtyleads.acquisitions",
   "name": "RealtyLeadsAI Acquisitions Manager",
-  "version": "0.1.3",
+  "version": "0.2.0",
   "publisher": {
     "id": "com.crosswiredstudios",
     "name": "CrosswiredStudios"
